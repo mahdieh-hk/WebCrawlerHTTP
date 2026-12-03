@@ -1,0 +1,24 @@
+{
+  "name": "webcrawlerhttp",
+  "version": "1.0.0",
+  "description": "Project for learn HTTP course https://www.youtube.com/watch?v=2JYT5f2isg4",
+  "homepage": "https://github.com/mahdieh-hk/WebCrawlerHTTP#readme",
+  "bugs": {
+    "url": "https://github.com/mahdieh-hk/WebCrawlerHTTP/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahdieh-hk/WebCrawlerHTTP.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
